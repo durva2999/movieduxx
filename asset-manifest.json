@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/moviedux/static/css/main.00e44ffd.css",
+    "main.js": "/moviedux/static/js/main.5a18173f.js",
+    "static/js/453.3a751163.chunk.js": "/moviedux/static/js/453.3a751163.chunk.js",
+    "index.html": "/moviedux/index.html",
+    "main.00e44ffd.css.map": "/moviedux/static/css/main.00e44ffd.css.map",
+    "main.5a18173f.js.map": "/moviedux/static/js/main.5a18173f.js.map",
+    "453.3a751163.chunk.js.map": "/moviedux/static/js/453.3a751163.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.00e44ffd.css",
+    "static/js/main.5a18173f.js"
+  ]
+}
